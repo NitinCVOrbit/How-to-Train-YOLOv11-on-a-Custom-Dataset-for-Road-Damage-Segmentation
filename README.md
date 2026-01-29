@@ -25,6 +25,3 @@ In this project, we train a **YOLOv11 segmentation model** to identify damaged r
 - NumPy  
 - Matplotlib  
 
----
-
-\
